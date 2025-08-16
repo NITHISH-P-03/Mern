@@ -1,0 +1,24 @@
+.post{
+    height: 200px;
+    width: 100vw;
+    background-color: antiquewhite;
+}
+
+.user{
+    font-style: italic;
+}
+
+h1{
+    color: red;
+}
+
+a{
+    text-decoration: none;
+    color: cyan;
+}
+button{
+    background-color: black;
+}
+.delete{
+    color: cyan;
+}

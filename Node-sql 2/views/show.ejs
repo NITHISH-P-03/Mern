@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users Data</title>
+    <style>
+        table,tr,th,td{
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <H1>Users Data</H1>
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Id</th>
+            <th>Username</th>
+            <th>email</th>
+           
+        </tr>
+        <%let cnt=1%>
+        
+            <%for(user of users){%>
+            <tr>
+                <td><%=cnt%></td>
+                <td><%=user.id%></td>
+                <td><%=user.username%></td>
+                <td><%=user.email%></td>
+                <td>
+                    <form method="GET" action="/users/<%=user.id%>/edit">
+                        <button>Edit UserName</button>
+                    </form>
+                </td>
+               
+            </tr>
+                <%cnt++;}%>
+                
+    </table>
+</body>
+</html>
